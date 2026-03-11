@@ -1,0 +1,7 @@
+todo
+
+ - task 
+ - priority [low, medium, high - default low]
+ - status [pending, done - default pending]
+ - due_date = DATE
+ - created_at - DATE TIME, default = current_time
